@@ -1,2 +1,4 @@
 .env
 credientials.json
+venv/
+summary.txt
